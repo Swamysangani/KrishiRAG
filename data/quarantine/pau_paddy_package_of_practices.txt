@@ -1,0 +1,48 @@
+# PUNJAB AGRICULTURAL UNIVERSITY (PAU) - PACKAGE OF PRACTICES FOR KHARIF CROPS
+# CROP: PADDY / RICE (ਓਰਾਈਜ਼ਾ ਸਟਾਈਵਾ / Oryza sativa) - ਝੋਨੇ ਦੀ ਕਾਸ਼ਤ
+
+## SECTION 1: VARIETIES & TRANSPLANTING
+- Recommended Short & Medium Duration Varieties: PR 126 (matures in 93 days after transplanting), PR 131, PR 128, PR 121, HKR 47.
+- Basmati Varieties: Pusa Basmati 1121, Pusa Basmati 1509, Pusa Basmati 1718, Pusa Basmati 1847.
+- Nursery Sowing & Transplanting Schedule:
+  * Short duration (PR 126): Nursery sowing around 25th May to 10th June; transplant 25-30 days old nursery after 20th June to conserve groundwater.
+  * Basmati: Transplanting in first fortnight of July.
+- Direct Seeded Rice (DSR / ਤਰ-ਵੱਤਰ ਡੀ.ਐਸ.ਆਰ.):
+  * Sowing from 1st to 15th June using Tar-wattar technique with Lucky Seed Drill.
+  * Seed Rate: 8-10 kg per acre.
+  * Weed control in DSR: Spray Stomp 30 EC (pendimethalin) @ 1.0 liter/acre within 2 days of sowing, followed by Nominee Gold (bispyribac sodium 10% SC) @ 100 ml/acre at 20-25 days after sowing if weeds appear.
+
+## SECTION 2: NUTRIENT MANAGEMENT (PER ACRE)
+- PR 126 & Medium Varieties:
+  * Nitrogen (N): 40 kg/acre (equivalent to 90 kg Urea). Apply in three equal splits: 1/3rd at 7 days, 1/3rd at 21 days, and 1/3rd at 35 days after transplanting. Do not apply urea after 35 days for PR 126.
+  * Phosphorus (P) & Potassium (K): Apply 27 kg DAP and 20 kg MOP per acre only if soil test shows deficiency; if wheat in the rotation received full recommended phosphorus, skip DAP for paddy.
+  * Zinc Deficiency (Khaira Disease / ਖਹਿਰਾ ਰੋਗ): Rusty brown pigmentation on lower leaves. Apply 25 kg Zinc Sulphate heptahydrate (21%) per acre at puddling or spray 0.5% Zinc Sulphate + 1% Urea solution.
+
+## SECTION 3: INSECT PEST MANAGEMENT (IPM)
+1. Yellow Stem Borer (ਤਣਾ ਛੇਦਕ / Scirpophaga incertulas):
+   - Symptoms: 'Dead heart' at vegetative stage; 'White earhead' with empty chaffy grains at panicle stage.
+   - ETL: 5% dead hearts or 1 egg mass per square meter.
+   - Non-Chemical / IPM: Install pheromone traps @ 8 per acre with Scirpophaga lure. Release Trichogramma japonicum egg parasitoids @ 40,000 per acre at weekly intervals.
+   - Chemical Control: Apply Cartap Hydrochloride 4G (Padan / Caldan) @ 10 kg per acre OR Ferterra 0.4% GR (chlorantraniliprole) @ 4 kg per acre OR spray Coragen 18.5 SC @ 60 ml in 100 liters of water per acre.
+
+2. Plant Hoppers (Whitebacked Plant Hopper WBPH and Brown Plant Hopper BPH / ਕਾਲਾ ਤੇਲਾ):
+   - Symptoms: 'Hopper burn' circular drying patches in dense canopy; insects congregate at base of tillers above water line.
+   - Cultural Control: Form walking alleys (30 cm gap every 3 meters) during transplanting to allow aeration. Drain water from field for 3-4 days when hopper population builds up.
+   - Chemical Control: Spray Chess 50 WG (pymetrozine) @ 120 g OR Osheen 20 SG (dinotefuran) @ 80 g in 100 liters of water per acre. Direct spray nozzle towards the base of plants.
+
+## SECTION 4: MAJOR DISEASES AND SCIENTIFIC MANAGEMENT
+1. Sheath Blight (Rhizoctonia solani):
+   - Symptoms: Snake-skin like greyish-green oval lesions on leaf sheath near water line, progressing upwards to flag leaf.
+   - Control: Spray Amistar Top 325 SC (azoxystrobin 18.2% + difenoconazole 11.4% SC) @ 200 ml OR Folicur 250 EC (tebuconazole) @ 200 ml OR Tilt 25 EC (propiconazole) @ 200 ml in 200 liters of water per acre. Direct spray to plant base.
+
+2. Bacterial Leaf Blight (BLB / ਪੱਤਿਆਂ ਦਾ ਝੁਲਸ ਰੋਗ - Xanthomonas oryzae):
+   - Symptoms: Water-soaked translucent stripes starting from leaf margins towards the base, turning wavy, bleached white to straw-colored. Bacterial ooze beads dry into amber crusts.
+   - Management: Drain standing water for 48 hours; completely stop nitrogen top-dressing during disease spread. No antibiotic chemical provides complete cure; grow resistant varieties (PR 126, PR 131).
+
+3. False Smut (Ustilaginoidea virens / ਹਲਦੀ ਰੋਗ):
+   - Symptoms: Individual grains transform into large greenish-yellow velvety spore balls, later turning dark olive green or black.
+   - Prevention: Spray Kocide 3000 (copper hydroxide 46.1% DF) @ 500 g OR Galileo 18.3 SE (picoxystrobin) @ 400 ml in 200 liters of water per acre at 50% boot leaf stage before panicle emergence.
+
+- General Safety Precautions:
+  * Do not mix unauthorized cocktails of pesticides and fertilizers.
+  * Always verify symptoms with PAU experts or nearest Krishi Vigyan Kendra (KVK).

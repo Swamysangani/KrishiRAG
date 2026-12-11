@@ -1,0 +1,18 @@
+# Trusted Agricultural & Government Domains for Fallback Web Search
+trusted_domains:
+  - "icar.org.in"        # Indian Council of Agricultural Research
+  - "pau.edu"            # Punjab Agricultural University
+  - "agricoop.gov.in"    # Department of Agriculture & Farmers Welfare, India
+  - "agmarknet.gov.in"   # Agricultural Marketing Information Network
+  - "pmkisan.gov.in"     # Pradhan Mantri Kisan Samman Nidhi
+  - "pmfby.gov.in"       # Pradhan Mantri Fasal Bima Yojana
+  - "kvk.icar.gov.in"    # Krishi Vigyan Kendra Portal
+  - "farmer.gov.in"      # Farmer Portal Gov of India
+  - "fao.org"            # Food and Agriculture Organization
+  - "krishi.icar.gov.in" # ICAR Krishi Repository
+
+allowed_patterns:
+  - "*.gov.in"
+  - "krishi.*"
+  - "*.pau.edu"
+  - "*.icar.org.in"

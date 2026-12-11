@@ -1,0 +1,65 @@
+# PUNJAB AGRICULTURAL UNIVERSITY (PAU) - PACKAGE OF PRACTICES FOR RABI CROPS
+# CROP: WHEAT (ਟਰਿਟਿਕਮ ਐਸਟੀਵਮ / Triticum aestivum) - ਕਣਕ ਦੀ ਕਾਸ਼ਤ
+
+## SECTION 1: CROP OVERVIEW & SOIL PREPARATION
+- Recommended Region: All districts of Punjab (Majha, Malwa, Doaba regions).
+- Optimal Sowing Time: 25th October to 15th November for timely sown wheat; up to 25th November for late sown.
+- Recommended Varieties: PBW 826, PBW 824, PBW 869, Unnat PBW 343, PBW 725, DBW 187, DBW 222, HD 3086.
+- Seed Rate: 40 to 45 kg per acre for normal sowing; 50 kg per acre for late sowing.
+- Seed Treatment: Treat seed before sowing with Vitavax 75 WP @ 2 g/kg seed or Raxil 2 DS (tebuconazole) @ 1 g/kg seed to protect against loose smut and flag smut.
+
+## SECTION 2: NUTRIENT AND FERTILIZER MANAGEMENT (PER ACRE)
+- Soil Testing: Always get soil tested for available Nitrogen (N), Phosphorus (P2O5), and Potassium (K2O).
+- Standard Recommendation for Average Punjab Soils (per acre):
+  * Nitrogen (N): 50 kg/acre (equivalent to 110 kg Urea)
+  * Phosphorus (P2O5): 25 kg/acre (equivalent to 55 kg DAP or 155 kg Single Superphosphate SSP)
+  * Potassium (K2O): 12 kg/acre (equivalent to 20 kg Muriate of Potash MOP)
+- Application Timing and Splits:
+  * Basal Dose: Drill entire quantity of Phosphorus (55 kg DAP) and Potassium (20 kg MOP) along with 1/3rd of Urea (35 kg) at the time of sowing.
+  * First Top Dressing: Apply 1/3rd Urea (35 kg) at the first irrigation (Crown Root Initiation CRI stage, 20-25 days after sowing).
+  * Second Top Dressing: Apply remaining 1/3rd Urea (40 kg) before the second irrigation (Tillering stage, 40-45 days after sowing).
+  * Zinc Deficiency: If soil is zinc deficient, apply 25 kg Zinc Sulphate heptahydrate (21%) or 16 kg Zinc Sulphate monohydrate (33%) per acre at sowing or with first irrigation.
+
+## SECTION 3: WEED MANAGEMENT
+- Broadleaf Weeds (Bathu, Kanda, Senji): Spray 2,4-D amine salt 58% SL @ 400 ml in 150 liters of water per acre 35-40 days after sowing.
+- Grassy Weeds (Gulli Danda / Phalaris minor):
+  * Pre-emergence: Spray Stomp 30 EC (pendimethalin) @ 1.0 to 1.5 liters in 200 liters of water per acre within 2-3 days of sowing.
+  * Post-emergence: If Phalaris minor appears, spray Leader 75 WG (sulfosulfuron) @ 13.5 g/acre or Axial 5 EC (pinoxaden) @ 400 ml/acre in 150 liters water using flat-fan nozzle.
+
+## SECTION 4: INSECT PEST MANAGEMENT (IPM)
+1. Wheat Aphid (ਕਣਕ ਦਾ ਚੇਪਾ / Sitobion avenae):
+   - Symptoms: Greenish-black small insects sucking sap from tender leaves and earheads, causing shriveled grains.
+   - Economic Threshold Level (ETL): 5 aphids per earhead.
+   - Integrated Control: Conserve natural predators like ladybird beetles and syrphid fly larvae. Do not spray if predators are abundant.
+   - Chemical Control: Only if ETL is crossed, spray Actara 25 WG (thiamethoxam) @ 20 g or Rogor 30 EC (dimethoate) @ 150 ml in 100 liters of water per acre.
+
+2. Termites (ਸਿਉਂਕ / Odontotermes obesus):
+   - In termite prone soils, treat seed with Cruiser 70 WS (thiamethoxam) @ 1 g/kg seed or Chlorpyrifos 20 EC @ 4 ml/kg seed before sowing.
+
+## SECTION 5: MAJOR DISEASES AND SCIENTIFIC MANAGEMENT
+1. Yellow Rust / Stripe Rust (ਪੀਲੀ ਕੁੰਗੀ / Puccinia striiformis):
+   - Causal Organism: Fungus Puccinia striiformis f. sp. tritici.
+   - Diagnostic Symptoms: Bright yellow powder/pustules arranged in distinct parallel stripes along the leaf veins. When touched with fingers or a white cloth, a yellow powdery fungal residue rubs off easily.
+   - Weather Conditions: High humidity and cool temperatures (10°C to 18°C) accompanied by frequent rains or heavy dew in December to February.
+   - Integrated Management & Prevention:
+     * Cultivate resistant varieties: PBW 826, PBW 824, PBW 869, Unnat PBW 343.
+     * Regularly scout field borders, especially in the sub-mountainous districts of Ropar, Gurdaspur, Hoshiarpur, Pathankot, and SBS Nagar.
+     * Avoid excess nitrogen application which promotes succulent vegetative growth vulnerable to infection.
+   - Chemical Control (PAU Recommended Dosages):
+     * At initial appearance of yellow rust pustules, immediately spray:
+       - Tilt 25 EC / Bumper 25 EC / Compass 25 EC (propiconazole 25% EC) @ 200 ml in 200 liters of water per acre.
+       OR
+       - Nativo 75 WG (trifloxystrobin 25% + tebuconazole 50% WG) @ 120 g in 200 liters of water per acre.
+       OR
+       - Opera 18.3 SE (pyraclostrobin 13.3% + epoxiconazole 5% SE) @ 200 ml in 200 liters of water per acre.
+     * If rust persists or weather remains foggy and wet, repeat spray after 15 days with an alternate fungicide.
+   - Mandatory Safety Precautions:
+     * Always wear protective gloves, face mask, and eye goggles during mixing and spraying.
+     * Spray during morning or evening hours when wind velocity is low.
+     * Do not spray immediately before rain; ensure at least 4-6 hours of rain-free window.
+     * Wash hands, face, and spray equipment thoroughly with clean water and soap after application.
+     * In serious or doubtful cases, immediately consult the local district Krishi Vigyan Kendra (KVK) or Block Agriculture Development Officer (ADO).
+
+2. Karnal Bunt (Tilletia indica):
+   - Symptoms: Partial conversion of wheat grain into black powdery mass with a foul fishy smell (trimethylamine).
+   - Control: Spray Tilt 25 EC (propiconazole) @ 200 ml in 200 liters water per acre at boot/heading stage if conditions are favorable (cloudy weather and rains during flowering).

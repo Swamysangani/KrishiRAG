@@ -1,0 +1,46 @@
+# GOVERNMENT OF INDIA & PUNJAB STATE AGRICULTURAL SCHEMES
+# DIRECTORY OF CENTRAL AND STATE WELFARE SCHEMES FOR FARMERS
+
+## 1. PRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN)
+- Objective: Provide income support to landholding farmer families across India.
+- Financial Benefit: ₹6,000 per year transferred directly to the farmer's bank account in three equal installments of ₹2,000 every four months (April-July, August-November, December-March).
+- Eligibility Criteria:
+  * Farmer family owning cultivable land in land records.
+  * Mandatory Requirements: Valid Aadhaar card linked with bank account (Direct Benefit Transfer DBT enabled), land ownership verification (Jamabandi/Fard), and completed e-KYC (via OTP on pmkisan.gov.in or biometric at CSC).
+- Exclusions: Institutional landholders; farmer families where any member is a current or former MP, MLA, Mayor, Class I/II government officer; doctors, engineers, lawyers; and income tax payers.
+- Official Portal: https://pmkisan.gov.in | Helpline: 155261 or 011-24300606.
+
+## 2. PRADHAN MANTRI FASAL BIMA YOJANA (PMFBY)
+- Objective: Comprehensive crop insurance coverage against non-preventable natural risks (drought, flood, unseasonal hail, pests, diseases).
+- Premium Rates for Farmers:
+  * Kharif foodgrain and oilseed crops: Maximum 2.0% of sum insured.
+  * Rabi foodgrain and oilseed crops: Maximum 1.5% of sum insured.
+  * Commercial / Horticultural crops (annual): Maximum 5.0% of sum insured.
+  * Remaining balance premium is subsidized equally by Central and State Governments.
+- Loss Assessment and Claim Procedure:
+  * Localized Calamities (Hailstorm, Landslide, Inundation, Cloudburst): The insured farmer must notify the insurance company, bank, or agriculture department within 72 hours of the disaster.
+  * Reporting Channels: National Crop Insurance Portal (NCIP), Crop Insurance Mobile App, or Toll-Free number 1800-180-1551 / 14447.
+  * Post-Harvest Losses: Coverage up to 14 days after harvest for crops cut and spread in the field for drying.
+
+## 3. KISAN CREDIT CARD (KCC) SCHEME
+- Objective: Provide timely and hassle-free short-term credit for crop cultivation, post-harvest expenses, farm maintenance, and allied activities (dairy, poultry, fisheries).
+- Interest Subvention and Effective Rate:
+  * Standard interest rate: 9% per annum.
+  * Government of India Interest Subvention: 2% subsidy brings the nominal rate to 7%.
+  * Prompt Repayment Incentive (PRI): Farmers who repay dues on or before the due date receive an additional 3% interest discount.
+  * Effective Interest Rate: Exactly 4.0% per annum for prompt-paying farmers up to a loan limit of ₹3.00 Lakh.
+- Collateral-Free Limit: Loans up to ₹1.60 Lakh are granted without any mortgage or collateral security.
+- Validity: Revolving cash credit facility valid for 5 years with annual renewal based on land holding and cropping pattern.
+
+## 4. PUNJAB STATE SUBSIDIZED AGRI-MACHINERY & CROP RESIDUE MANAGEMENT (CRM) SCHEME
+- Objective: Discourage paddy straw burning in Punjab and promote in-situ and ex-situ straw management.
+- Eligible Machinery: Super Seeder, Happy Seeder, Smart Seeder, Paddy Straw Chopper/Mulcher, Baler, Rake, Super SMS on combine harvesters.
+- Subsidy Structure:
+  * Individual Farmers: 50% subsidy on the purchase price of approved machines.
+  * Custom Hiring Centers (CHCs), Co-operative Societies, and Farmer Producer Organizations (FPOs): 80% subsidy for setting up machinery banks.
+- Application Portal: Department of Agriculture and Farmers Welfare, Punjab (agrimachinerypb.com).
+
+## 5. PM KUSUM SCHEME (SOLAR AGRI PUMPS)
+- Objective: Provide solar-powered agricultural pumps to reduce reliance on grid electricity and diesel pumps.
+- Subsidies: Central Government provides 30%, State Government provides 30% or more, and farmer contributes remaining 40% (or 10% cash + 30% bank loan).
+- Capacity: 3 HP, 5 HP, 7.5 HP standalone solar pump sets.

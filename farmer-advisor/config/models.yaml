@@ -1,0 +1,55 @@
+# Model configuration for Farmer Advisory System (KrishiRAG)
+# HARD CONSTRAINT: Only free providers (Groq and OpenRouter models with :free suffix).
+
+llm:
+  # Primary provider (Groq)
+  primary_provider: "groq"
+  fallback_provider: "openrouter"
+
+  groq:
+    routing_model: "openai/gpt-oss-20b"
+    grading_model: "openai/gpt-oss-20b"
+    generation_model: "openai/gpt-oss-120b"
+    # Groq vision model with confirmed input_modalities: ['text', 'image']
+    vision_model: "qwen/qwen3.8-27b"
+    stt_model: "whisper-large-v3-turbo"
+    temperature: 0.1
+    max_tokens: 1024
+
+  openrouter:
+    # Must all have :free suffix - matched dynamically against active free catalog
+    routing_model: "inclusionai/ling-3.2-flash:free"
+    grading_model: "inclusionai/ling-3.2-flash:free"
+    generation_model: "google/gemma-4-31b-it:free"
+    vision_model: "nvidia/nemotron-3.5-super-vl:free"
+    fallback_candidates:
+      routing:
+        - "inclusionai/ling-3.2-flash:free"
+        - "liquid/lfm-3-1.7b:free"
+        - "google/gemma-4-26b-a4b-it:free"
+      generation:
+        - "google/gemma-4-31b-it:free"
+        - "nvidia/nemotron-3.5-lightning:free"
+        - "google/gemma-4-26b-a4b-it:free"
+      vision:
+        - "nvidia/nemotron-3.5-super-vl:free"
+    temperature: 0.1
+    max_tokens: 1024
+
+resilience:
+  max_retries: 3
+  initial_delay_seconds: 1.5
+  backoff_multiplier: 2.0
+  max_delay_seconds: 15.0
+  request_timeout_seconds: 30.0
+  cache_enabled: true
+  cache_ttl_seconds: 43200  # 12 hours
+
+embeddings:
+  provider: "local"
+  # Default local multilingual model: runs on CPU/GPU without external API
+  # NOTE: E5 models require 'passage: ' prefix for documents and 'query: ' prefix for queries
+  model_name: "intfloat/multilingual-e5-small"
+  alternative_model_name: "BAAI/bge-m3"
+  normalize_embeddings: true
+  cache_dir: "data/processed/embeddings_cache"

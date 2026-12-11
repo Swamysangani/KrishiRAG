@@ -1,0 +1,45 @@
+# Registry of Authentic Source Documents for KrishiRAG
+# HARD REQUIREMENT: Every file in data/raw/ MUST have a verified entry here.
+
+sources:
+  pp_rabi.pdf:
+    title: "Package of Practices for Crops of Punjab - Rabi 2025-26"
+    publisher: "Punjab Agricultural University (PAU), Ludhiana"
+    url: "https://www.pau.edu"
+    edition_year: "2025-26"
+    crop: "wheat"
+
+  Revised_Operational_Guidelines.pdf:
+    title: "Pradhan Mantri Fasal Bima Yojana (PMFBY) Operational Guidelines (Revised)"
+    publisher: "Department of Agriculture, Cooperation and Farmers Welfare, Ministry of Agriculture & Farmers Welfare, GoI"
+    url: "https://pmfby.gov.in"
+    edition_year: "2020-Revised"
+    crop: "all_crops"
+
+  FINAL_WBCIS_OGs_23.03.2016.pdf:
+    title: "Restructured Weather Based Crop Insurance Scheme (WBCIS) Operational Guidelines"
+    publisher: "Department of Agriculture, Cooperation and Farmers Welfare, Ministry of Agriculture & Farmers Welfare, GoI"
+    url: "https://agricoop.gov.in"
+    edition_year: "2016"
+    crop: "all_crops"
+
+  Operational Guidelines of Financing Facility under Agriculture Infrastructure Fund.pdf:
+    title: "Central Sector Scheme of Financing Facility under Agriculture Infrastructure Fund Guidelines"
+    publisher: "Department of Agriculture, Cooperation & Farmers Welfare, Ministry of Agriculture & Farmers Welfare, GoI"
+    url: "https://agriwelfare.gov.in"
+    edition_year: "2020"
+    crop: "all_crops"
+
+  PM-KMY - Operational Guidelines.pdf:
+    title: "Pradhan Mantri Kisan Maan Dhan Yojana (PM-KMY) Operational Guidelines"
+    publisher: "Department of Agriculture, Cooperation & Farmers Welfare, Ministry of Agriculture & Farmers Welfare, GoI"
+    url: "https://pmkmy.gov.in"
+    edition_year: "2019"
+    crop: "all_crops"
+
+  finalKCCCircular.pdf:
+    title: "Kisan Credit Card (KCC) Scheme Master Circular"
+    publisher: "Reserve Bank of India / NABARD"
+    url: "https://rbi.org.in"
+    edition_year: "2019"
+    crop: "all_crops"

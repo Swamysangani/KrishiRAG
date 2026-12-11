@@ -1,0 +1,56 @@
+# ICAR-NCIPM & CIB&RC INTEGRATED PEST MANAGEMENT (IPM) & REGULATORY GUIDELINES
+# EDITION: 2025-26 | AUTHORITIES: ICAR-NCIPM (ncipm.gov.in) & CIB&RC (cibrc.nic.in)
+
+## 1. MANDATORY IPM HIERARCHY (ORGANIC & BIOLOGICAL FIRST)
+In accordance with ICAR-NCIPM protocols, chemical intervention must always be the last line of defense:
+1. Cultural & Agronomic Management:
+   - Always cultivate PAU/ICAR recommended disease-resistant varieties.
+   - Strictly follow optimum sowing windows to avoid pest peak periods.
+   - Avoid excessive Nitrogen fertilization (excess Urea causes succulent vegetative growth attracting aphids, rusts, and planthoppers).
+   - Maintain border sanitation and destroy alternative weed hosts.
+2. Mechanical & Physical Management:
+   - Install pheromone traps (@ 8-10 traps/acre) for monitoring and mass trapping of stem borers and bollworms.
+   - Use yellow sticky traps (@ 15-20 traps/acre) for whiteflies and aphids.
+   - Erect bird perches (T-shaped bamboo sticks @ 10-15 per acre) to encourage predatory insectivorous birds.
+3. Biological & Bio-pesticide Management:
+   - Seed Bio-priming: Treat seeds with Trichoderma viride or Trichoderma harzianum @ 5-10 g/kg seed to prevent root rot, collar rot, and seedling blight.
+   - Bio-agent Release: Release egg parasitoids Trichogramma japonicum / Trichogramma chilonis @ 40,000 to 50,000 per acre at weekly intervals.
+   - Botanical Insecticides: Spray Neem seed kernel extract (NSKE 5%) or Azadirachtin 0.03% (300 ppm) @ 1.0 liter/acre or Azadirachtin 0.15% EC (1500 ppm) @ 400 ml/acre at initial pest appearance.
+4. Chemical Pesticides (CIB&RC Registered Label Claims Only):
+   - Never apply chemical pesticides prophylactically or on calendar dates.
+   - Only spray when the Economic Threshold Level (ETL) is definitively crossed.
+   - Only use insecticides and fungicides that have approved label claims registered by CIB&RC for that specific crop and target pest.
+
+## 2. CIB&RC APPROVED WHEAT CHEMICAL LABEL CLAIMS
+- Yellow Rust / Stripe Rust (Puccinia striiformis):
+  * Propiconazole 25% EC (Tilt / Bumper): 200 ml in 200 L water per acre. Pre-Harvest Interval (PHI): 30 days.
+  * Tebuconazole 25.9% m/m EC (Folicur): 200 ml in 200 L water per acre. PHI: 30 days.
+  * Trifloxystrobin 25% + Tebuconazole 50% WG (Nativo): 120 g in 200 L water per acre. PHI: 21 days.
+- Wheat Aphid (Sitobion avenae):
+  * Thiamethoxam 25% WG (Actara): 20 g in 80-100 L water per acre (ETL > 5 aphids/earhead). PHI: 21 days.
+  * Quinalphos 25% EC: 400 ml in 150 L water per acre.
+
+## 3. CIB&RC APPROVED PADDY / RICE CHEMICAL LABEL CLAIMS
+- Yellow Stem Borer & Leaf Folder:
+  * Chlorantraniliprole 18.5% SC (Coragen): 60 ml in 100 L water per acre. PHI: 47 days.
+  * Cartap Hydrochloride 4% G (Padan / Caldan): 10 kg broadcast per acre in standing water. PHI: 30 days.
+  * Flubendiamide 39.35% SC (Fame): 20 ml in 150 L water per acre. PHI: 40 days.
+- Sheath Blight (Rhizoctonia solani):
+  * Azoxystrobin 18.2% + Difenoconazole 11.4% SC (Amistar Top): 200 ml in 200 L water per acre.
+  * Hexaconazole 5% SC (Contaf): 400 ml in 200 L water per acre.
+- Brown Plant Hopper (BPH) & WBPH:
+  * Pymetrozine 50% WG (Chess): 120 g in 100 L water per acre. PHI: 19 days.
+  * Dinotefuran 20% SG (Osheen): 80 g in 100 L water per acre. PHI: 21 days.
+
+## 4. AGROCHEMICAL SAFETY, PPE & TOXICITY HAZARD CODES
+- Toxicity Warning Colors:
+  * RED Triangle: Extremely Toxic (avoid unless strictly prescribed by authority).
+  * YELLOW Triangle: Highly Toxic.
+  * BLUE Triangle: Moderately Toxic.
+  * GREEN Triangle: Slightly Toxic (preferred in IPM programs).
+- Mandatory Personal Protective Equipment (PPE):
+  * Chemical-resistant nitrile gloves, cotton face mask covering mouth and nose, safety goggles, full-sleeve shirt, full trousers, and gumboots.
+  * Spray direction: Always spray moving with the wind; never spray facing into the wind.
+  * Never eat, drink, or chew tobacco during chemical handling and spraying.
+  * Disposal: Triple-rinse empty pesticide containers and puncture them; never reuse for household storage.
+  * Emergency contact in case of accidental poisoning / serious symptom: Rush to nearest Civil Hospital or call National Poisons Information Centre (1800-116-117) and PAU Plant Clinic (0161-2401960 Ext: 367).

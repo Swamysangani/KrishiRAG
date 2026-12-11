@@ -1,0 +1,17 @@
+[project]
+name = "krishirag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abhinav", email = "abhinavsunil@hotmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+krishirag = "krishirag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
